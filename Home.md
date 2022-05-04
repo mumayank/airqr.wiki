@@ -1,0 +1,3 @@
+Welcome to the airqr wiki!
+
+This project was build as I had a requirement to scan QR code from the camera stream. After doing research on the solution available, I zeroed it down to the best solution for the problem. Then, had to spend some more time in implementing the solution perfectly by taking care of all edge-cases. This made me think what about fellow-developers out there? Why do they need to spend the same time in this trivial solution? So, I packaged everything as a library - AirQr!
